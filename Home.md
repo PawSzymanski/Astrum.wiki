@@ -1,2 +1,7 @@
-//TO DO
-//Dziendobry
+**//TO DO:**
+
+
+**//IN PROGRES:**
+
+
+**//DONE:**
