@@ -16,6 +16,6 @@
 
 **//IN PROGRES
 
--loading thinsg to gamestage
+-loading thinsg to gameplay_stage
 
 **//DONE:**
