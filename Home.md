@@ -14,7 +14,7 @@
 
 -system od rozwalenia statku (prędkość? siła?)
 
-**//IN PROGRES
+**//IN PROGRES**
 
 
 
