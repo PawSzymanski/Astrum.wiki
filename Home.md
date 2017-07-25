@@ -1,7 +1,5 @@
 **//TO DO:**
 
--PHISICS 2D wysylanie eventu o kolizji
-
 -system od platform (kolizje) nieyladowanie/wylądowanie
 
 -ekran przegranej
@@ -19,5 +17,7 @@
 
 
 **//DONE:**
+
+-PHISICS 2D wysylanie eventu o kolizji
 
 -loading thinsg to gameplay_stage
