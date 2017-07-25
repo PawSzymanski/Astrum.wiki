@@ -1,5 +1,7 @@
 **//TO DO:**
 
+-warunki przejscia lvl
+
 -system od platform (kolizje) nieyladowanie/wylądowanie
 
 -ekran przegranej
