@@ -2,8 +2,6 @@
 
 -warunki przejscia lvl
 
--system od platform (kolizje) nieyladowanie/wylądowanie
-
 -ekran przegranej
 
 -ekran wygranej
@@ -12,11 +10,12 @@
 
 -wykrywanie niepowodzenia lvl
 
--system od rozwalenia statku (prędkość? siła?)
 
 **//IN PROGRES**
 
+-system od rozwalenia statku (prędkość? siła?) PATRYK
 
+-system od platform (kolizje) nieyladowanie/wylądowanie PAWEŁ
 
 **//DONE:**
 
