@@ -1,23 +1,22 @@
 **//TO DO:**
 
--warunki przejscia lvl
+-warunki przejscia lvl (wylądowanie na platformach / umieszczenie obiektu w dobrym miejscu)
+
+-wykrywanie niepowodzenia lvl
 
 -ekran przegranej
 
 -ekran wygranej
 
--wykrywanie końca lvl
-
--wykrywanie niepowodzenia lvl
-
-
 **//IN PROGRES**
-
--system od rozwalenia statku (prędkość? siła?) PATRYK
 
 -system od platform (kolizje) nieyladowanie/wylądowanie PAWEŁ
 
+-system od dzwigu PATRYK
+
 **//DONE:**
+
+-system od rozwalenia statku (prędkość? siła?) PATRYK
 
 -PHISICS 2D wysylanie eventu o kolizji
 
