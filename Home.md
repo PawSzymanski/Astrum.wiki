@@ -10,11 +10,11 @@
 
 **//IN PROGRES**
 
--system od platform (kolizje) nieyladowanie/wylądowanie PAWEŁ
-
 -system od dzwigu PATRYK
 
 **//DONE:**
+
+-system od platform (kolizje) nieyladowanie/wylądowanie PAWEŁ
 
 -system od rozwalenia statku (prędkość? siła?) PATRYK
 
