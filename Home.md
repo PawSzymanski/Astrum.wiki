@@ -10,9 +10,11 @@
 
 **//IN PROGRES**
 
--system od dzwigu PATRYK
+-system od umieszczania objektów PATRYK
 
 **//DONE:**
+
+-system od dzwigu PATRYK
 
 -system od platform (kolizje) nieyladowanie/wylądowanie PAWEŁ
 
