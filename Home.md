@@ -27,3 +27,5 @@
 -PHISICS 2D wysylanie eventu o kolizji
 
 -loading things to gameplay_stage PAWEŁ
+
+-engine system (forces itp.) PAWEł
