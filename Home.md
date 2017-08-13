@@ -1,6 +1,6 @@
 **//TO DO:**
 
--warunki przejscia lvl (wylądowanie na platformach / umieszczenie obiektu w dobrym miejscu)
+-warunki przejscia lvl (umieszczenie obiektu w dobrym miejscu)
 
 -wykrywanie niepowodzenia lvl
 
@@ -13,6 +13,9 @@
 -system od umieszczania objektów PATRYK
 
 **//DONE:**
+-warunki przejscia lvl (wylądowanie na platformach) PAWEŁ
+
+-system od animacji PAWEŁ
 
 -system od dzwigu PATRYK
 
@@ -22,4 +25,4 @@
 
 -PHISICS 2D wysylanie eventu o kolizji
 
--loading thinsg to gameplay_stage
+-loading things to gameplay_stage PAWEŁ
