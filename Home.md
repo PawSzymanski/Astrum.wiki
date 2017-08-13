@@ -13,6 +13,7 @@
 -system od umieszczania objektów PATRYK
 
 **//DONE:**
+
 -warunki przejscia lvl (wylądowanie na platformach) PAWEŁ
 
 -system od animacji PAWEŁ
